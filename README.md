@@ -16,7 +16,7 @@ Aplicação web desenvolvida com o framework Django que permite ao usuário envi
 
 ## ⚙️ Como rodar o projeto
 
-1. Clone o repositório:
+1. Clone o repositorio:
 ```
 git clone https://github.com/seu-usuario/seu-repositorio.git
 ```
@@ -44,7 +44,9 @@ python manage.py migrate
 python manage.py runserver
 ```
 
-7. Acesse no navegador: `http://127.0.0.1:8000/produto/cadastrar/`
-
+7. Acesse no navegador:
+```
+http://127.0.0.1:8000/produto/cadastrar/
+```
 ---
 Desenvolvido como projeto de aprendizado com Django. 🐍
